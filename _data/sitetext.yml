@@ -13,7 +13,7 @@ en: &DEFAULT_EN
   header:
     title: "I'm a person-of-little-to-no-concern located in Boston/California/the internet. This is a website I made for showing you other things I've made!"
     text: Hi, I'm Allison!
-    profileimg: assets/img/IMG_6290.jpg
+    profileimg: assets/img/prof.png
     button: "'Bleep Bloop' Projects"
     buttonlink: "#explore"
 
@@ -23,7 +23,7 @@ en: &DEFAULT_EN
     text: "Lorem ipsum dolor sit amet consectetur."
     section: portfolio
     closebutton: "Close Project"
-    image: assets/img/IMG_6290.jpg
+    image: assets/img/prof.png
     categorylist:
       - "Robotics"
       - "Code"
